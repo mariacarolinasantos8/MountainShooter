@@ -57,7 +57,7 @@ class Level:
             pygame.display.flip()
             #Collisions
             EntityMediator.verify_collision(entity_list=self.entity_list)
-            EntityMediator.verify_collision(entity_list=self.entity_list)
+            EntityMediator.verify_health(entity_list=self.entity_list)
         pass
 
     def level_text(self, text_size: int, text: str, text_color: tuple, text_pos: tuple):
