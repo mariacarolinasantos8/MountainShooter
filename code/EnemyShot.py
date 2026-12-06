@@ -1,4 +1,5 @@
 from code.Const import ENTITY_SPEED
+from code.Entity import Entity
 
 
 class EnemyShot(Entity):
@@ -11,4 +12,4 @@ class EnemyShot(Entity):
 
 
     def shoot(self):
-        return EnemyShot(name=f'{self.name}Shot', position=(self.rect.centerx, self.rectcentery))
+        return EnemyShot(name=f'{self.name}Shot', position=(self.rect.centerx, self.rect.centery))
